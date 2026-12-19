@@ -789,6 +789,7 @@ export default function Desktop() {
           <span className="-mt-1 ml-3 inline-block rounded-md bg-[#ff4f9a] px-1.5 py-0.5 text-[10px] font-semibold text-white">Thrinath</span>
         </div>
       )}
+      
       {!boot && demo && !mobile && <button onClick={() => setDemo(false)} className="absolute bottom-6 right-6 z-[56] rounded-full bg-ink/85 px-4 py-2 text-xs text-white">skip intro ›</button>}
       {exp && <Experience origin={origin} start={startSec} muted={muted} onSound={toggle} onExit={(c) => { setExp(false); if (c) open("compose"); }} />}
       {boot && (
